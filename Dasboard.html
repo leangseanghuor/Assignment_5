@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dashboard</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+    <body class="bg-[#f5f7fb] font-sans text-slate-800">
+        <div class="min-h-screen flex">
+
+            <aside
+                class="w-64 bg-white border-r border-slate-200 flex flex-col justify-between">
+                <div>
+                    <div class="p-6">
+                        <h1
+                            class="text-2xl font-bold text-blue-700">PrecisionLedger</h1>
+                        <p class="text-xs text-slate-400">GLOBAL LOGISTICS</p>
+                    </div>
+                    <nav class="px-4 space-y-2">
+                        <a
+                            class="flex items-center gap-3 px-4 py-3 bg-blue-50 text-blue-700 rounded-md font-medium"><i
+                                class="fa-solid  fa-table-columns text-sm  text-blue-600"></i>Dashboard</a>
+                        <a
+                            class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-50 rounded-md transition"><i
+                                class="fa-solid fa-boxes-stacked text-sm"></i>Inventory</a>
+                        <a
+                            class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-50 rounded-md transition">
+                            <i
+                                class="fa-solid fa-circle-info text-sm"></i>Product
+                            Details</a>
+                        <a
+                            class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-50 rounded-md transition">
+                            <i
+                                class="fa-solid fa-bars-staggered text-sm"></i>Stock
+                            Adjustment</a>
+                    </nav>
+                </div>
+                <div class="p-4 space-y-3">
+                    <button
+                        class="w-full bg-blue-700 text-white py-3 rounded-xl font-semibold">New
+                        Entry</button>
+                    <p class="text-sm text-slate-500 px-2">Settings</p>
+                    <p class="text-sm text-slate-500 px-2">Support</p>
+                </div>
+            </aside>
+
+            <main class="flex-1 p-6">
+
+                <div
+                    class="flex flex-col md:flex-row gap-4 md:items-center md:justify-between mb-8">
+                    <input type="text" placeholder="Search inventory..."
+                        class="w-full md:w-96 px-4 py-3 rounded-xl bg-white border border-slate-200 outline-none">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-white border flex items-center justify-center">🔔</div>
+                        <div
+                            class="flex items-center gap-3 bg-white px-4 py-2 rounded-xl border">
+                            <div
+                                class="w-10 h-10 rounded-full bg-blue-700 text-white flex items-center justify-center">A</div>
+                            <div>
+                                <p class="font-semibold">Alex Sterling</p>
+                                <p class="text-xs text-slate-400">OPS LEAD</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-start justify-between gap-4 mb-6">
+                    <div>
+                        <h2 class="text-4xl font-bold">Global Inventory
+                            Status</h2>
+                        <p class="text-slate-500 mt-2">Live architectural
+                            overview of assets across the European Hub.</p>
+                    </div>
+                    <button
+                        class="bg-white border px-5 py-3 rounded-xl font-semibold">⬇
+                        Export Report</button>
+                </div>
+
+                <div class="grid grid-cols-3 gap-5 mb-6">
+                    <div
+                        class="bg-white rounded-2xl p-6 border-l-4 border-blue-500 shadow-sm">
+                        <p class="text-xs tracking-widest text-slate-400">TOTAL
+                            MANAGED ITEMS</p>
+                        <h3
+                            class="text-5xl font-bold text-blue-700 mt-4">12,842</h3>
+                        <p class="mt-6 text-green-600 font-medium">+4.2% from
+                            last month</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 shadow-sm">
+                        <p class="text-xs tracking-widest text-slate-400">TOTAL
+                            PORTFOLIO VALUE</p>
+                        <h3 class="text-5xl font-bold mt-4">$2.4M</h3>
+                        <p class="mt-6 text-slate-500">Assets categorized as
+                            High-Value</p>
+                    </div>
+                    <div class="bg-rose-100 rounded-2xl p-6 shadow-sm">
+                        <p class="text-xs tracking-widest text-rose-500">OUT OF
+                            STOCK</p>
+                        <h3
+                            class="text-5xl font-bold text-rose-700 mt-4">14</h3>
+                        <p class="mt-6 text-rose-600 font-medium">Initiate
+                            Restock Request</p>
+                    </div>
+                </div>
+
+                <div class="grid lg:grid-cols-3 gap-6 mb-6">
+                    <div
+                        class="lg:col-span-2 bg-white rounded-2xl p-6 shadow-sm min-h-[350px]">
+                        <h3 class="text-2xl font-bold">Stock Movement
+                            Narrative</h3>
+                        <p class="text-slate-400 mb-8">Daily inbound vs outbound
+                            flow velocity</p>
+                        <div class="h-64 rounded-2xl bg-white p-6 shadow-sm">
+                            <div
+                                class="flex bottom-6 justify-between items-center mb-6">
+
+                            </div>
+
+                            <div
+                                class="grid grid-cols-7 gap-2 text-center mb-6">
+                                <div>
+                                    <p class="text-sm text-gray-400">Mon</p>
+                                </div>
+
+                                <div>
+                                    <p class="text-sm text-gray-400">Tue</p>
+                                </div>
+
+                                <div>
+                                    <p class="text-sm text-gray-400">Wed</p>
+                                </div>
+
+                                <div>
+                                    <p class="text-sm text-gray-400">Thu</p>
+                                </div>
+
+                                <div>
+                                    <p class="text-sm text-gray-400">Fri</p>
+                                </div>
+
+                                <div>
+                                    <p class="text-sm text-gray-400">Sat</p>
+                                </div>
+
+                                <div>
+                                    <p class="text-sm text-gray-400">Sun</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 shadow-sm">
+                        <h3 class="text-2xl font-bold mb-5">Low Stock
+                            Events</h3>
+                        <div class="space-y-4">
+                            <div
+                                class="border rounded-xl p-4 flex justify-between"><span>
+                                    Quantum Router X-50</span><span
+                                    class="font-bold">8</span></div>
+                            <div
+                                class="border rounded-xl p-4 flex justify-between"><span>
+                                    Graphene Battery Pack</span><span
+                                    class="font-bold">12</span></div>
+                            <div
+                                class="border rounded-xl p-4 flex justify-between"><span>
+                                    Industrial LIDAR Unit</span><span
+                                    class="font-bold text-rose-600">3</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm overflow-x-auto">
+                    <h3 class="text-2xl font-bold mb-4">Transaction History</h3>
+                    <table class="w-full text-left min-w-[700px]">
+                        <thead class="text-slate-400 text-sm border-b">
+                            <tr>
+                                <th class="py-3">ITEM IDENTITY</th>
+                                <th>STATUS</th>
+                                <th>ORIGIN/DEST</th>
+                                <th>VOLUME</th>
+                                <th>TIMESTAMP</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="py-4">Precision Alloy Steel 50mm</td>
+                                <td><span
+                                        class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">IN-STOCK</span></td>
+                                <td>Frankfurt Hub 4</td>
+                                <td class="text-blue-700 font-semibold">+450
+                                    units</td>
+                                <td>Today, 14:22</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-4">Fiber Optic Cable (Cat-8)</td>
+                                <td><span
+                                        class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">DISPATCHED</span></td>
+                                <td>Berlin Data Center</td>
+                                <td>-1,200m</td>
+                                <td>Today, 11:05</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4">Titanium Casting #88</td>
+                                <td><span
+                                        class="bg-rose-100 text-rose-700 px-3 py-1 rounded-full text-sm">BLOCKED</span></td>
+                                <td>Quality Control B</td>
+                                <td class="text-rose-700">0 units</td>
+                                <td>Yesterday, 16:40</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <footer
+                    class="mt-12 pt-8 border-t border-slate-200 flex justify-between items-center text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-blue-900">Precision Ledger</span>
+                        <span class="font-medium normal-case">© 2024 PRECISION
+                            LEDGER GLOBAL LOGISTICS — HIGH PERFORMANCE STOCK
+                            CONTROL SYSTEM.</span>
+                    </div>
+                    <div class="flex space-x-6">
+                        <a href="#" class="hover:text-blue-600">Privacy <br>
+                            Policy</a>
+                        <a href="#" class="hover:text-blue-600">Audit <br>
+                            Logs</a>
+                        <a href="#" class="hover:text-blue-600">System <br>
+                            Status</a>
+                    </div>
+                </footer>
+            </main>
+        </div>
+    </body>
+</html>
